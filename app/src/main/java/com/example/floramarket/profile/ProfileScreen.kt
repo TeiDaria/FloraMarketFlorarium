@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.AsyncImage
 import com.example.floramarket.create.rememberMultipleImagePicker
-import com.example.floramarket.viewmodel.UserViewModel
+import com.example.floramarket.profile.UserViewModel
 
 
 fun formatPhoneForDisplay(phone: String): String {

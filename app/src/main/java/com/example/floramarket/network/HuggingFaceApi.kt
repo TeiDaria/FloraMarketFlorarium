@@ -14,14 +14,14 @@ interface HuggingFaceApi {
 }
 
 data class ChatCompletionRequest(
-    val model: String = "deepseek-ai/DeepSeek-V3",
+    val model: String = "deepseek-ai/DeepSeek-V4.1-Flash",
     val messages: List<ChatMessage>,
     val max_tokens: Int = 50,
     val temperature: Double = 0.7
 )
 
 data class ChatMessage(
-    val role: String,  // "user" или "system"
+    val role: String,
     val content: String
 )
 

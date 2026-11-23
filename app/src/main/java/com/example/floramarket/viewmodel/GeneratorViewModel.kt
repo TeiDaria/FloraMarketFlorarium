@@ -12,7 +12,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 class GeneratorViewModel : ViewModel() {
-    private val apiKey = "###" //здесь мой ключ
+    private val apiKey = "" //здесь мой ключ
     private val TAG = "GeneratorViewModel"
 
     var generatedName by mutableStateOf("")
@@ -46,7 +46,7 @@ class GeneratorViewModel : ViewModel() {
         """.trimIndent()
 
         val request = ChatCompletionRequest(
-            model = "deepseek-ai/DeepSeek-V3:fastest",
+            model = "deepseek-ai/DeepSeek-V4.1-Flash",
             messages = listOf(
                 ChatMessage(
                     role = "user",

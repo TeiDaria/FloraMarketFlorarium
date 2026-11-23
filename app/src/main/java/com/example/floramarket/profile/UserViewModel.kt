@@ -1,4 +1,4 @@
-package com.example.floramarket.viewmodel
+package com.example.floramarket.profile
 
 import android.app.Application
 import android.net.Uri
@@ -14,7 +14,7 @@ import kotlinx.coroutines.launch
 
 class UserViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val userDao = AppDatabase.getDatabase(application).userDao()
+    private val userDao = AppDatabase.Companion.getDatabase(application).userDao()
 
     var user by mutableStateOf(User())
         private set

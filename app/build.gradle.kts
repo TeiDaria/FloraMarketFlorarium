@@ -2,6 +2,7 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     id("com.google.devtools.ksp")
+    id("io.gitlab.arturbosch.detekt") version "1.23.7"
 }
 
 android {
